@@ -1,0 +1,4 @@
+{
+  "note": "Sample do-not-call numbers used to demonstrate the DND check. In production this is replaced by the official NDNC registry lookup.",
+  "numbers": ["9999900001", "9999900002", "9999900003"]
+}

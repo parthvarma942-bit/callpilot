@@ -1,0 +1,8 @@
+[
+  {"text": "tomorrow at 4 pm", "time": "tomorrow 4 pm"},
+  {"text": "kal shaam 5 baje", "time": "kal shaam 5 baje"},
+  {"text": "today evening", "time": "today evening"},
+  {"text": "Monday morning", "time": "monday morning"},
+  {"text": "कल सुबह", "time": "कल सुबह"},
+  {"text": "I don't know", "time": null}
+]

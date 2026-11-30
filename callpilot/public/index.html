@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CallPilot: the first call, made for you</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div>
+        <h1>CallPilot</h1>
+        <p>Tell it about your work once. It makes the first call to your lead, in their language.</p>
+      </div>
+    </div>
+    <p id="status-line" class="status-line" role="status"></p>
+  </header>
+
+  <nav class="steps" aria-label="Steps">
+    <button data-step="brief" class="step is-active">1. Your brief</button>
+    <button data-step="lead" class="step">2. The lead</button>
+    <button data-step="call" class="step">3. The call</button>
+    <button data-step="result" class="step">4. Result</button>
+  </nav>
+
+  <main>
+    <!-- 1. BRIEF -->
+    <section id="step-brief" class="panel">
+      <div class="two-col">
+        <div>
+          <h2>Brief the AI</h2>
+          <p class="hint">Answer by voice or by typing. You can switch at any time. The AI uses only what you say here, and nothing else, when it talks to your lead.</p>
+          <div id="brief-chat" class="chat" aria-live="polite"></div>
+          <div class="composer">
+            <button id="brief-mic" class="mic" type="button" aria-label="Speak your answer">
+              <span class="mic-dot"></span><span class="mic-label">Speak</span>
+            </button>
+            <input id="brief-input" type="text" placeholder="Or type your answer here" autocomplete="off">
+            <button id="brief-send" class="btn" type="button">Send</button>
+          </div>
+          <p id="brief-voice-note" class="hint"></p>
+        </div>
+        <div>
+          <h2>Summary card</h2>
+          <p class="hint">Check it, fix anything, then confirm. You can edit every field.</p>
+          <form id="brief-form" class="card" autocomplete="off">
+            <label>Your name<input name="name" required></label>
+            <label>Main service<input name="service" placeholder="e.g. web design" required></label>
+            <label>All services<input name="services" placeholder="e.g. websites, logos, landing pages"></label>
+            <label>Experience<input name="experience" placeholder="e.g. 4 years"></label>
+            <label>Price range<input name="priceRange" placeholder="e.g. rupees 15,000 to 40,000"></label>
+            <label>Delivery time<input name="turnaround" placeholder="e.g. 10 days"></label>
+            <label>One proof point<input name="proof" placeholder="e.g. I built sites for 30 small businesses"></label>
+            <div class="row">
+              <button type="submit" class="btn primary">Confirm brief</button>
+              <button type="button" id="demo-brief" class="btn ghost">Use demo brief</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. LEAD -->
+    <section id="step-lead" class="panel" hidden>
+      <h2>Who should the AI call?</h2>
+      <p class="hint">Phone numbers are checked against the do-not-call list before any call is placed.</p>
+      <form id="lead-form" class="card narrow" autocomplete="off">
+        <label>Lead's name<input name="name" required></label>
+        <label>Business<input name="business" placeholder="e.g. Meera Bakery"></label>
+        <label>Mobile number<input name="phone" inputmode="tel" placeholder="10-digit number" required></label>
+        <label>What you know about them<input name="context" placeholder="e.g. Found them on Instagram, no website yet"></label>
+        <label>Language they prefer
+          <select name="language">
+            <option value="en">English</option>
+            <option value="hn">Hinglish</option>
+            <option value="hi">Hindi</option>
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" name="demo" checked> Demo mode: you play the lead, and the calling-hours check is skipped</label>
+        <div class="row">
+          <button type="submit" class="btn primary">Start the call</button>
+          <button type="button" id="demo-lead" class="btn ghost">Use demo lead</button>
+        </div>
+        <p id="lead-error" class="error" role="alert"></p>
+      </form>
+    </section>
+
+    <!-- 3. CALL -->
+    <section id="step-call" class="panel" hidden>
+      <div class="call-head">
+        <div>
+          <h2 id="call-title">Call in progress</h2>
+          <p id="call-sub" class="hint"></p>
+        </div>
+        <div id="call-state" class="call-state" data-state="idle"><span class="pulse"></span><span id="call-state-text">Idle</span></div>
+      </div>
+      <div id="call-chat" class="chat tall" aria-live="polite"></div>
+      <div class="composer">
+        <button id="call-mic" class="mic" type="button" aria-label="Speak as the lead">
+          <span class="mic-dot"></span><span class="mic-label">Speak as the lead</span>
+        </button>
+        <input id="call-input" type="text" placeholder="Or type the lead's reply" autocomplete="off">
+        <button id="call-send" class="btn" type="button">Send</button>
+        <button id="call-end" class="btn ghost" type="button">End call</button>
+      </div>
+      <p class="hint">Try: "haan bolo", "kitna paisa lagega", "I'm busy right now", or "stop calling me". Say nothing for 6 seconds with the mic on to hear the silence prompt.</p>
+    </section>
+
+    <!-- 4. RESULT -->
+    <section id="step-result" class="panel" hidden>
+      <h2>Call result</h2>
+      <div id="result-body" class="empty">No call yet. Finish a call to see its summary here.</div>
+      <h3>Recent calls</h3>
+      <div id="recent" class="recent"></div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

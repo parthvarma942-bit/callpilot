@@ -1,0 +1,12 @@
+{
+  "name": "callpilot",
+  "version": "1.0.0",
+  "description": "Voice-first AI that makes the first sales call for Indian freelancers (hackathon prototype).",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}

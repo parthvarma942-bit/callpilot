@@ -1,0 +1,251 @@
+[
+ {
+  "text": "Yes, go ahead",
+  "intent": "yes",
+  "lang": "en"
+ },
+ {
+  "text": "haan bolo",
+  "intent": "yes",
+  "lang": "hn"
+ },
+ {
+  "text": "हाँ बताइए",
+  "intent": "interested",
+  "lang": "hi"
+ },
+ {
+  "text": "Sure, tell me more",
+  "intent": "interested",
+  "lang": "en"
+ },
+ {
+  "text": "ji haan theek hai",
+  "intent": "yes",
+  "lang": "hn"
+ },
+ {
+  "text": "bilkul",
+  "intent": "yes",
+  "lang": "hn"
+ },
+ {
+  "text": "I'm interested, send me details",
+  "intent": "interested",
+  "lang": "en"
+ },
+ {
+  "text": "mujhe website chahiye",
+  "intent": "interested",
+  "lang": "hn"
+ },
+ {
+  "text": "We are looking for a designer for our brand",
+  "intent": "interested",
+  "lang": "en"
+ },
+ {
+  "text": "I'm busy right now",
+  "intent": "not_now",
+  "lang": null
+ },
+ {
+  "text": "abhi busy hoon, baad mein baat karte hain",
+  "intent": "not_now",
+  "lang": "hn"
+ },
+ {
+  "text": "अभी नहीं, बाद में कॉल करना",
+  "intent": "not_now",
+  "lang": "hi"
+ },
+ {
+  "text": "I am driving, call later",
+  "intent": "not_now",
+  "lang": "en"
+ },
+ {
+  "text": "Not interested, thanks",
+  "intent": "not_interested",
+  "lang": "en"
+ },
+ {
+  "text": "nahi chahiye, interest nahi hai",
+  "intent": "not_interested",
+  "lang": "hn"
+ },
+ {
+  "text": "हमें ज़रूरत नहीं है",
+  "intent": "not_interested",
+  "lang": "hi"
+ },
+ {
+  "text": "we already have a designer",
+  "intent": "not_interested",
+  "lang": "en"
+ },
+ {
+  "text": "No",
+  "intent": "no",
+  "lang": null
+ },
+ {
+  "text": "nahi",
+  "intent": "no",
+  "lang": "hn"
+ },
+ {
+  "text": "How much does it cost?",
+  "intent": "ask_price",
+  "lang": "en"
+ },
+ {
+  "text": "kitna paisa lagega",
+  "intent": "ask_price",
+  "lang": "hn"
+ },
+ {
+  "text": "इसकी कीमत क्या होगी",
+  "intent": "ask_price",
+  "lang": "hi"
+ },
+ {
+  "text": "what are your rates",
+  "intent": "ask_price",
+  "lang": "en"
+ },
+ {
+  "text": "How long will delivery take?",
+  "intent": "ask_turnaround",
+  "lang": "en"
+ },
+ {
+  "text": "kitne din mein ho jayega",
+  "intent": "ask_turnaround",
+  "lang": "hn"
+ },
+ {
+  "text": "Do you have a portfolio?",
+  "intent": "ask_proof",
+  "lang": "en"
+ },
+ {
+  "text": "tell me about your experience",
+  "intent": "ask_proof",
+  "lang": "en"
+ },
+ {
+  "text": "What services do you offer?",
+  "intent": "ask_services",
+  "lang": "en"
+ },
+ {
+  "text": "aap kya kaam karte ho",
+  "intent": "ask_services",
+  "lang": "hn"
+ },
+ {
+  "text": "Who are you?",
+  "intent": "ask_who",
+  "lang": "en"
+ },
+ {
+  "text": "kaun bol raha hai",
+  "intent": "ask_who",
+  "lang": "hn"
+ },
+ {
+  "text": "Is this a scam?",
+  "intent": "suspicious",
+  "lang": "en"
+ },
+ {
+  "text": "are you a robot",
+  "intent": "suspicious",
+  "lang": "en"
+ },
+ {
+  "text": "Please stop calling me",
+  "intent": "dnc",
+  "lang": "en"
+ },
+ {
+  "text": "don't call me again",
+  "intent": "dnc",
+  "lang": "en"
+ },
+ {
+  "text": "call mat karo",
+  "intent": "dnc",
+  "lang": "hn"
+ },
+ {
+  "text": "फोन मत करो",
+  "intent": "dnc",
+  "lang": "hi"
+ },
+ {
+  "text": "remove my number",
+  "intent": "dnc",
+  "lang": null
+ },
+ {
+  "text": "you idiot",
+  "intent": "abuse",
+  "lang": null
+ },
+ {
+  "text": "bakwas band karo",
+  "intent": "abuse",
+  "lang": "hn"
+ },
+ {
+  "text": "",
+  "intent": "unclear",
+  "lang": null
+ },
+ {
+  "text": "hmm",
+  "intent": "statement",
+  "lang": null
+ },
+ {
+  "text": "We run a small bakery in Pune and need Instagram posts",
+  "intent": "statement",
+  "lang": "en"
+ },
+ {
+  "text": "Our shop has no website at all",
+  "intent": "statement",
+  "lang": "en"
+ },
+ {
+  "text": "mera ek cafe hai Jaipur mein",
+  "intent": "statement",
+  "lang": "hn"
+ },
+ {
+  "text": "stop calling",
+  "intent": "dnc",
+  "lang": null,
+  "confidence": 0.2
+ },
+ {
+  "text": "yes please",
+  "intent": "unclear",
+  "lang": "en",
+  "confidence": 0.3
+ },
+ {
+  "text": "haan theek hai",
+  "intent": "unclear",
+  "lang": "hn",
+  "confidence": 0.45
+ },
+ {
+  "text": "Yes that is fine",
+  "intent": "yes",
+  "lang": "en",
+  "confidence": 0.92
+ }
+]
